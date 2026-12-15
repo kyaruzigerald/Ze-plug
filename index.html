@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<title>ZE Plug Bar Spot Lounge</title>
+<style>
+:root{--bg:#f5f5f7;--card:#fff;--tx:#1b1b1f;--mu:#6b6b76;--ac:#d97706;--bd:#e3e3e8;--bad:#dc2626;--ok:#16a34a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121214;--card:#1d1d21;--tx:#f2f2f4;--mu:#9a9aa6;--bd:#2c2c33}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121214;--card:#1d1d21;--tx:#f2f2f4;--mu:#9a9aa6;--bd:#2c2c33}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--tx);font:16px 'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:84px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220' fill='none' stroke='%23d97706' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 20h12v22l6 14v60H24V56l6-14z'/%3E%3Cpath d='M36 76v26'/%3E%3Cpath d='M110 40h40v60h-40z M150 54h14v30h-14 M108 40q8-14 20-8q12-8 22 8'/%3E%3Cpath d='M60 150h50l-25 30z M85 180v22 M70 204h30'/%3E%3Cpath d='M170 150l10 50h-24z M165 150h20'/%3E%3C/svg%3E");background-size:220px}
+h2,h3{font-family:'Playfair Display',Georgia,serif;letter-spacing:.3px}
+.lg{display:flex;align-items:center;gap:12px;justify-content:center;margin:6px 0 14px}.lg .t1{font:900 30px 'Playfair Display',Georgia,serif;letter-spacing:4px;background:linear-gradient(90deg,#fde68a,#d97706,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}.lg .t2{font-size:11px;letter-spacing:3px;color:var(--ac);font-weight:600}.lg.sm{justify-content:flex-start;margin:0 0 10px}.lg.sm .t1{font-size:20px;letter-spacing:2px}.lg.sm .t2{font-size:9px;letter-spacing:2px}
+main{max-width:720px;margin:0 auto;padding:14px}
+h2{margin:6px 0 12px}h3{margin:0 0 8px}.mu{color:var(--mu);font-size:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stat b{display:block;font-size:22px}
+button{background:var(--ac);color:#fff;border:0;border-radius:12px;padding:14px 16px;font-size:16px;font-weight:600;cursor:pointer;min-height:48px}
+button.b2{background:transparent;color:var(--tx);border:1px solid var(--bd)}button.bd{background:var(--bad)}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:16px;min-height:46px}
+label{display:block;font-size:13px;color:var(--mu);margin:8px 0 3px}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
+.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--bd)}.item:last-child{border:0}
+.pb{text-align:left;background:var(--card);color:var(--tx);border:1px solid var(--bd);padding:14px}.pb small{display:block;color:var(--mu);font-weight:400}
+.low{color:var(--bad)}.ok{color:var(--ok)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;background:none;color:var(--mu);border-radius:0;font-size:12px;padding:10px 2px}nav button.on{color:var(--ac)}
+.ov{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:20px;z-index:9}.md{background:var(--card);padding:18px;border-radius:16px;width:100%;max-width:340px}
+.tb{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:20px;z-index:20;max-width:90%}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:7px 6px;border-bottom:1px solid var(--bd);text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+textarea{width:100%;height:140px;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:8px}
+.by{text-align:center;margin:28px 0 8px;isolation:isolate}.by .bl{display:block;font-size:11px;letter-spacing:6px;text-transform:uppercase;color:var(--mu);margin-bottom:6px}.by .bl::before,.by .bl::after{content:"✦";color:var(--ac);margin:0 8px}
+.gw{position:relative;display:inline-block;font:900 52px/1.1 'Playfair Display',Georgia,serif;letter-spacing:3px;animation:fl 6s ease-in-out infinite}
+.gw span{display:block;white-space:nowrap}
+.g3{position:absolute;left:0;top:0;color:#78350f;text-shadow:1px 1px #92400e,2px 2px #92400e,3px 3px #78350f,4px 4px #78350f,5px 5px #451a03,6px 6px #451a03,7px 7px 9px rgba(0,0,0,.45)}
+.gl{position:relative;background:linear-gradient(100deg,#fff7c2 0%,#fbbf24 22%,#d97706 45%,#fde68a 60%,#b45309 80%,#fbbf24 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite}
+@keyframes sh{to{background-position:-220% 0}}
+@keyframes fl{0%,100%{transform:perspective(520px) rotateX(10deg) rotateY(-9deg) translateY(0)}50%{transform:perspective(520px) rotateX(10deg) rotateY(9deg) translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.gw,.gl{animation:none}}
+.al{font-weight:600;border-left:5px solid var(--ok)}.al.bad{border-left-color:var(--bad)}
+@media print{nav,.np{display:none!important}}
+</style></head><body>
+<main id="app"></main>
+<div class="by"><span class="bl">Built by</span><div class="gw"><span class="g3" aria-hidden="true">Gelard</span><span class="gl">Gelard</span></div></div><nav id="nav" class="np"></nav>
+<script>
+const K='barstock_v2',CUR='TZS ';
+let S,user=null,tab='home',mode='open',edit=null,rd=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f=n=>CUR+Math.round(n).toLocaleString();
+const q=(o,id)=>+(o&&o[id])||0;
+const ds=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>ds(new Date());
+const lastN=n=>{const a=[];for(let i=n-1;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);a.push(ds(d))}return a};
+function seed(){const P=[['Tusker','Beer','500ml',2000,3000,24],['Guinness','Beer','500ml',2300,3500,24],['Heineken','Beer','330ml',2500,4000,12],['Smirnoff','Spirit','750ml',16000,28000,3],['Coca-Cola','Soft drink','300ml',500,1000,24]];
+ return{theme:'auto',products:P.map((p,i)=>({id:'p'+(i+1),name:p[0],cat:p[1],size:p[2],buy:p[3],sell:p[4],min:Math.max(3,Math.round(p[5]/3))})),days:{},n:6}}
+function load(){try{S=JSON.parse(localStorage.getItem(K))}catch(e){}if(!S)S=seed();S.lowP=S.lowP??30000;S.highP=S.highP??150000;S.nt=S.nt||{}}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}pushCfg()}
+function getDay(d){if(!S.days[d]){const prev=Object.keys(S.days).filter(x=>x<d).sort().pop(),o={};S.products.forEach(p=>o[p.id]=prev?close(prev,p.id):0);S.days[d]={open:o,recv:{},sold:{},waste:{},log:[]};save()}return S.days[d]}
+function close(d,id){const x=S.days[d];return q(x.open,id)+q(x.recv,id)-q(x.sold,id)-q(x.waste,id)}
+function totals(d){const x=S.days[d];let s=0,c=0;if(x)S.products.forEach(p=>{const n=q(x.sold,p.id);s+=n*p.sell;c+=n*p.buy});return{s,p:s-c}}
+function logo(s){const g='url(#gg'+s+')',z=s?44:84;return`<div class="lg ${s?'sm':''}"><svg width="${z}" height="${z}" viewBox="0 0 100 100"><defs><linearGradient id="gg${s}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".5" stop-color="#d97706"/><stop offset="1" stop-color="#92400e"/></linearGradient></defs><circle cx="50" cy="50" r="46" fill="#111" stroke="${g}" stroke-width="4"/><circle cx="50" cy="50" r="39" fill="none" stroke="${g}" stroke-width="1.2" stroke-dasharray="2 3"/><path d="M28 22l8 9 6-12 8 12 8-12 6 12 8-9-4 18H32z" fill="${g}"/><text x="50" y="68" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="900" font-size="30" fill="${g}">ZE</text><path d="M32 76h36" stroke="${g}" stroke-width="1.5"/><circle cx="50" cy="82" r="2" fill="${g}"/></svg><div><div class="t1">ZE PLUG</div><div class="t2">★ BAR SPOT LOUNGE ★</div></div></div>`}
+let vLang='en-US',vAns='',vRec=null;
+function voiceCard(){const sw=vLang==='sw-TZ';return`<div class="card"><h3>🎤 Ask a price</h3><div class="row"><button id="mic" onclick="listen()">🎤 Tap and speak</button><button class="b2" style="flex:0 0 80px" onclick="vLang=vLang==='en-US'?'sw-TZ':'en-US';render()">${sw?'SW':'EN'}</button></div><div class="row" style="margin-top:8px"><input id="vq" placeholder="${sw?'au andika: bei ya Tusker':'or type: price of Tusker'}" onkeydown="if(event.key==='Enter')answerQ(this.value)"><button class="b2" style="flex:0 0 80px" onclick="answerQ($('#vq').value)">Ask</button></div><div id="vans" style="margin-top:10px;font-weight:600">${vAns}</div></div>`}
+function lev(a,b){const m=[];for(let i=0;i<=a.length;i++)m[i]=[i];for(let j=1;j<=b.length;j++)m[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return m[a.length][b.length]}
+function findDrink(t){const w=t.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean),c=[...w];for(let i=0;i<w.length-1;i++)c.push(w[i]+w[i+1]);let best=null,bd=9;S.products.forEach(p=>{const n=p.name.toLowerCase().replace(/[^a-z0-9]/g,'');c.forEach(x=>{const d=lev(x,n);if(d<bd&&d<=Math.max(1,Math.floor(n.length*.3))){bd=d;best=p}})});return best}
+function answerQ(t){t=(t||'').trim();const sw=vLang==='sw-TZ';if(!t)return toast(sw?'Sema au andika swali':'Say or type a question');const p=findDrink(t);let m;
+ if(!p)m=sw?'Sijaelewa kinywaji. Jaribu tena.':'Sorry, I could not find that drink. Please try again.';
+ else{const n=close(today(),p.id),stock=/stock|left|remain|baki|ngapi/i.test(t);m=stock?(sw?`${p.name} zimebaki ${n}.`:`${p.name}: ${n} left in stock.`):(sw?`${p.name} ${p.size} ni shilingi ${p.sell.toLocaleString()} za Tanzania.`:`${p.name} ${p.size} costs ${p.sell.toLocaleString()} Tanzanian shillings.`)}
+ vAns=`<span class="mu">“${esc(t)}”</span><br>${esc(m)}`;const e=$('#vans');if(e)e.innerHTML=vAns;
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(m);u.lang=vLang;speechSynthesis.speak(u)}catch(x){}}
+function listen(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return toast('Voice is not supported here. Type your question instead.');
+ try{if(vRec)vRec.abort();vRec=new R();vRec.lang=vLang;vRec.interimResults=false;vRec.maxAlternatives=3;$('#mic').textContent='🎙 Listening…';
+ vRec.onresult=e=>{const a=[...e.results[0]].map(x=>x.transcript),hit=a.find(x=>findDrink(x))||a[0];$('#vq').value=hit;answerQ(hit)};
+ vRec.onerror=e=>toast(e.error==='not-allowed'||e.error==='service-not-allowed'?'Microphone blocked. Allow it or type your question.':'Could not hear you. Try again.');
+ vRec.onend=()=>{const x=$('#mic');if(x)x.textContent='🎤 Tap and speak'};vRec.start()}catch(e){toast('Voice failed. Type your question instead.')}}
+function toast(m,ms){const t=document.createElement('div');t.className='tb';t.textContent=m;document.body.append(t);setTimeout(()=>t.remove(),ms||2200)}
+let DB=null,CFG=null,CFGL=false,LIVE=false,SALES=[],CHATD=[],chatInit=false,lastCfg='',seen=+(localStorage.getItem('zeseen')||0);
+let uid=(()=>{try{let u=localStorage.getItem('zeuid');if(!u){u='d'+Math.random().toString(36).slice(2,10);localStorage.setItem('zeuid',u)}return u}catch(e){return'd'+Math.random().toString(36).slice(2,10)}})();
+const busy=()=>{const a=document.activeElement;return!!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))||!!document.querySelector('.ov')};
+const er=e=>toast('Sync problem: '+((e&&e.code)||'error'),4000);
+function cfgObj(){const days={};Object.keys(S.days).forEach(k=>{const x=S.days[k];days[k]={open:x.open,recv:x.recv,waste:x.waste};if(x.demo){days[k].demo=1;days[k].sold=x.sold}});return{products:S.products,days,lowP:S.lowP,highP:S.highP,n:S.n}}
+function pushCfg(){if(!DB||!CFGL||user!=='manager')return;const o=cfgObj(),j=JSON.stringify(o);if(j===lastCfg)return;lastCfg=j;DB.doc('bar/config').set(o).catch(()=>{lastCfg='';toast('Could not sync. Check your connection.')})}
+function rebuild(){if(CFG){S.products=CFG.products;S.lowP=CFG.lowP;S.highP=CFG.highP;S.n=CFG.n;const nd={};Object.keys(CFG.days).forEach(k=>{const x=CFG.days[k];nd[k]={open:x.open||{},recv:x.recv||{},waste:x.waste||{},sold:x.demo?(x.sold||{}):{},log:[],demo:x.demo}});S.days=nd}
+ Object.keys(S.days).forEach(k=>{if(!S.days[k].demo){S.days[k].sold={};S.days[k].log=[]}});
+ SALES.forEach(r=>{const d=getDay(r.day);Object.keys(r.items||{}).forEach(k=>d.sold[k]=q(d.sold,k)+r.items[k]);(r.log||[]).forEach(e=>d.log.push({...e,u:r.uid}))});
+ Object.keys(S.days).forEach(k=>S.days[k].log.sort((a,b)=>a.t<b.t?-1:1))}
+function afterSync(){if(!user)return;checkAll();if(!busy())render()}
+function mySale(e){if(!DB)return;const day=today(),r=SALES.find(x=>x.day===day&&x.uid===uid),o=r?{...r,items:{...r.items},log:[...r.log]}:{day,uid,name:user,items:{},log:[]};o.items[e.id]=q(o.items,e.id)+e.q;o.log.push(e);o.log=o.log.slice(-100);SALES=SALES.filter(x=>x!==r);SALES.push(o);DB.doc('sales/'+day+'_'+uid).set(o).catch(()=>toast('Sale not synced. Check your connection.'))}
+function msgs(){const a=[];CHATD.forEach(r=>(r.msgs||[]).forEach(m=>a.push({...m,name:r.name,uid:r.uid})));return a.sort((x,y)=>x.ts-y.ts).slice(-80)}
+const unread=()=>msgs().filter(m=>m.uid!==uid&&m.ts>seen).length;
+function chatHTML(){const m=msgs();return m.length?m.map(x=>{const me=x.uid===uid;return`<div style="margin:8px 0;text-align:${me?'right':'left'}"><small class="mu">${esc(x.name)} · ${new Date(x.ts).toTimeString().slice(0,5)}</small><div style="display:inline-block;max-width:85%;padding:8px 12px;border-radius:14px;border:1px solid var(--bd);text-align:left;background:${me?'var(--ac)':'var(--bg)'};color:${me?'#fff':'var(--tx)'}">${esc(x.text)}</div></div>`}).join(''):'<p class="mu">No messages yet.</p>'}
+function updChat(){const e=$('#cl');if(!e)return;e.innerHTML=chatHTML();e.scrollTop=e.scrollHeight;seen=Date.now();try{localStorage.setItem('zeseen',seen)}catch(x){}}
+function sendMsg(){const i=$('#cm'),t=i.value.trim();if(!t)return;if(!DB)return toast('Chat needs shared mode');const mon=today().slice(0,7),id=mon+'_'+uid,r=CHATD.find(x=>x.mon+'_'+x.uid===id),o={mon,uid,name:user==='manager'?'Manager':'Bartender',msgs:[...(r?r.msgs:[]),{ts:Date.now(),text:t.slice(0,500)}].slice(-200)};CHATD=CHATD.filter(x=>x!==r);CHATD.push(o);DB.doc('chat/'+id).set(o).catch(()=>toast('Message not sent'));i.value='';updChat()}
+async function initDB(){try{if(!window.claude)return;const [d,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!d)return;DB=d;try{if(u)uid=await u.id()}catch(e){}
+ setTimeout(()=>{if(!LIVE)toast('Shared mode is slow to connect. Working on this phone for now.',4000)},10000);
+ DB.doc('bar/config').onSnapshot(s=>{CFG=s.exists?s.data():null;CFGL=true;LIVE=true;if(CFG){rebuild();lastCfg=JSON.stringify(cfgObj())}else pushCfg();afterSync()},er);
+ DB.collection('sales').where('day','>=',lastN(31)[0]).onSnapshot(s=>{SALES=s.docs.map(x=>x.data());rebuild();afterSync()},er);
+ DB.collection('chat').onSnapshot(s=>{const prev=Math.max(0,...msgs().filter(m=>m.uid!==uid).map(m=>m.ts));CHATD=s.docs.map(x=>x.data());const nw=msgs().filter(m=>m.uid!==uid&&m.ts>prev);if(chatInit&&nw.length&&user){const l=nw[nw.length-1];notify('💬 '+l.name+':',l.text)}chatInit=true;if(tab==='chat'&&user)updChat();else afterSync()},er)}catch(e){}}
+function notify(t,b){try{if('Notification' in window&&Notification.permission==='granted')new Notification(t,{body:b})}catch(e){}try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}setTimeout(()=>toast(t+' '+b,4500),2300)}
+function checkAll(){const d=today();getDay(d);S.nt=S.nt||{};S.products.forEach(p=>{const n=close(d,p.id),k=d+p.id;if(n<5){if(!S.nt[k]){S.nt[k]=1;notify('📦 Low stock:',p.name+' has only '+n+' left')}}else delete S.nt[k]});
+ const T=totals(d);if(user==='manager'&&T.s>0&&T.p>=S.highP&&!S.nt['hi'+d]){S.nt['hi'+d]=1;notify('🎉 Congratulations!','Profit reached '+f(T.p))}save()}
+function forecast(){const pts=lastN(14).slice(0,-1).map((k,i)=>({i,v:S.days[k]?totals(k).p:null})).filter(p=>p.v!==null);if(pts.length<3)return null;const n=pts.length,sx=pts.reduce((a,p)=>a+p.i,0),sy=pts.reduce((a,p)=>a+p.v,0),sxy=pts.reduce((a,p)=>a+p.i*p.v,0),sxx=pts.reduce((a,p)=>a+p.i*p.i,0),den=n*sxx-sx*sx,b=den?(n*sxy-sx*sy)/den:0,a=(sy-b*sx)/n;return{next:[14,15,16].map(i=>Math.max(0,a+b*i)),slope:b,avg:sy/n}}
+function alerts(){const o=[],T=totals(today()),y=lastN(2)[0],Y=S.days[y]?totals(y):null,F=forecast();
+ if(T.s>0&&T.p>=S.highP)o.push(['ok','🎉 Congratulations! Today’s profit '+f(T.p)+' has passed your target of '+f(S.highP)+'.']);
+ if(Y&&Y.p<S.lowP)o.push(['bad','⚠️ Yesterday’s profit was only '+f(Y.p)+', below your low level of '+f(S.lowP)+'.']);else if(Y&&Y.p>=S.highP)o.push(['ok','🎉 Yesterday’s profit '+f(Y.p)+' beat your target. Well done!']);
+ if(F&&F.next[0]<S.lowP)o.push(['bad','📉 Forecast: tomorrow’s profit may fall to about '+f(F.next[0])+', below '+f(S.lowP)+'.']);
+ S.products.filter(p=>close(today(),p.id)<5).forEach(p=>o.push(['bad','📦 '+p.name+' is below 5 bottles ('+close(today(),p.id)+' left). Reorder now.']));return o}
+const sh=n=>n>=1000?Math.round(n/1000)+'k':Math.round(n);
+function chart(){const L14=lastN(14),A=L14.map((k,i)=>({i,v:S.days[k]?totals(k).p:null})).filter(p=>p.v!==null),F=forecast(),fp=F?F.next.map((v,j)=>({i:14+j,v})):[];if(!A.length)return'';
+ const mx=Math.max(...A.map(p=>p.v),...fp.map(p=>p.v),S.lowP*1.2,1),W=340,H=175,Lm=40,R=8,T=10,B=26,X=i=>Lm+(W-Lm-R)*i/16,Y=v=>T+(H-T-B)*(1-v/mx),P=a=>a.map((p,j)=>(j?'L':'M')+X(p.i).toFixed(1)+' '+Y(p.v).toFixed(1)).join(' ');
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Profit per day with forecast">`;
+ [0,.5,1].forEach(g=>{const y=Y(mx*g);s+=`<line x1="${Lm}" x2="${W-R}" y1="${y}" y2="${y}" stroke="var(--bd)"/><text x="${Lm-4}" y="${y+3}" text-anchor="end" font-size="9" fill="var(--mu)">${sh(mx*g)}</text>`});
+ s+=`<line x1="${Lm}" x2="${W-R}" y1="${Y(S.lowP)}" y2="${Y(S.lowP)}" stroke="#dc2626" stroke-dasharray="4 3"/>`;
+ if(S.highP<=mx)s+=`<line x1="${Lm}" x2="${W-R}" y1="${Y(S.highP)}" y2="${Y(S.highP)}" stroke="#16a34a" stroke-dasharray="4 3"/>`;
+ s+=`<path d="${P(A)}" fill="none" stroke="var(--ac)" stroke-width="2.5"/>`+A.map(p=>`<circle cx="${X(p.i)}" cy="${Y(p.v)}" r="3" fill="var(--ac)"/>`).join('');
+ if(fp.length){const base=A.filter(p=>p.i<13).pop()||A[A.length-1];s+=`<path d="${P([base,...fp])}" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="5 4"/>`+fp.map(p=>`<circle cx="${X(p.i)}" cy="${Y(p.v)}" r="3" fill="#3b82f6"/>`).join('')+`<text x="${X(15)}" y="${H-8}" text-anchor="middle" font-size="9" fill="#3b82f6">forecast</text>`}
+ [0,6,13].forEach(i=>s+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="9" fill="var(--mu)">${L14[i].slice(5)}</text>`);
+ return s+'</svg><p class="mu">🟠 actual profit per day · 🔵 forecast · red line = low level</p>'}
+function trendCard(){const F=forecast();let t;
+ if(F){const th=Math.abs(F.slope)<Math.max(1,F.avg)*.02?'➡️ Profit is steady':F.slope>0?'📈 Profit is trending up':'📉 Profit is trending down';
+  t=`<p><b>${th}</b> (${F.slope>=0?'+':'−'}${f(Math.abs(F.slope))} per day)</p><div class="sc"><table><tr><th>Forecast</th><th>Profit</th></tr>${F.next.map((v,j)=>`<tr><td>${['Tomorrow','In 2 days','In 3 days'][j]}</td><td>${f(v)}</td></tr>`).join('')}</table></div><p class="mu">An estimate from the trend of your past days. It is a guess, not a promise.</p>`}
+ else t='<p class="mu">Needs at least 3 completed days of sales to predict.</p>';
+ return`<div class="card"><h3>📈 Profit by day</h3>${chart()}${t}<div class="row np" style="margin-top:8px"><button class="b2" onclick="demo(1)">Add test history</button><button class="b2" onclick="demo(0)">Remove test history</button></div></div>`}
+function demo(add){if(add)lastN(14).slice(0,-1).forEach((k,i)=>{if(S.days[k])return;const o={},sold={};S.products.forEach(p=>{o[p.id]=80;sold[p.id]=Math.round(Math.random()*(8+i*1.2)+4)});S.days[k]={open:o,recv:{},sold,waste:{},log:[],demo:1}});else Object.keys(S.days).forEach(k=>{if(S.days[k].demo)delete S.days[k]});save();render()}
+function settingsCard(){return`<div class="card"><h3>🔔 Profit alerts</h3><label>Warn me when daily profit is below (TZS)</label><input id="lp" type="number" min="0" value="${S.lowP}"><label>Congratulate me when daily profit reaches (TZS)</label><input id="hp" type="number" min="0" value="${S.highP}"><button style="width:100%;margin-top:12px" onclick="saveLim()">Save levels</button><button class="b2" style="width:100%;margin-top:8px" onclick="enableNotif()">Enable phone notifications</button><p class="mu">You get an alert when any drink drops below 5 bottles. Phone notifications only appear while the app is open.</p></div>`}
+function saveLim(){const a=$('#lp').value,b=$('#hp').value;if(a===''||b===''||!(+a>=0)||!(+b>+a))return toast('Enter both levels; high must be above low');S.lowP=+a;S.highP=+b;save();toast('Levels updated');render()}
+function enableNotif(){try{if(!('Notification' in window))return toast('Notifications are not supported here');Notification.requestPermission().then(r=>toast(r==='granted'?'Notifications on':'Notifications blocked'))}catch(e){toast('Notifications are not available here')}}
+function ask(t,hint,cb){const m=document.createElement('div');m.className='ov';m.innerHTML=`<div class="md"><h3>${esc(t)}</h3><p class="mu">${esc(hint)}</p><input id="aq" type="number" inputmode="numeric" min="1" step="1" value="1"><div class="row" style="margin-top:12px"><button class="b2" id="ac">Cancel</button><button id="ak">OK</button></div></div>`;document.body.append(m);const i=m.querySelector('#aq');i.select();m.querySelector('#ac').onclick=()=>m.remove();
+ m.querySelector('#ak').onclick=()=>{const v=+i.value;if(!Number.isInteger(v)||v<1)return toast('Enter a whole number, 1 or more');if(cb(v)!==false)m.remove()}}
+function login(role){const pin=$('#pin').value;const ok=role==='manager'?pin==='1234':pin==='0000';if(!ok)return toast('Wrong PIN');user=role;tab=role==='manager'?'home':'sell';checkAll();render()}
+function logout(){user=null;render()}
+function theme(){S.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';save();render()}
+function go(t){tab=t;edit=null;render()}
+function sell(id){const p=S.products.find(x=>x.id===id),d=getDay(today()),st=close(today(),id);if(st<1)return toast(p.name+' is out of stock');
+ ask('Sell '+p.name,'In stock: '+st+' · '+f(p.sell)+' each',v=>{if(v>st){toast('Only '+st+' in stock');return false}d.sold[id]=q(d.sold,id)+v;const e={id,q:v,t:new Date().toTimeString().slice(0,5)};d.log.push({...e,u:uid});save();mySale(e);toast('Sold '+v+' × '+p.name);checkAll();render()})}
+function undo(i){const d=getDay(today()),l=d.log.splice(i,1)[0];d.sold[l.id]=q(d.sold,l.id)-l.q;
+ if(DB){const r=SALES.find(x=>x.day===today()&&x.uid===l.u);if(r){const lg=[...r.log],k=lg.findIndex(e=>e.id===l.id&&e.q===l.q&&e.t===l.t),it={...r.items};if(k>=0){lg.splice(k,1);it[l.id]=Math.max(0,q(it,l.id)-l.q);const o={...r,items:it,log:lg};SALES=SALES.filter(x=>x!==r);SALES.push(o);DB.doc('sales/'+o.day+'_'+o.uid).set(o).catch(()=>toast('Undo not synced'))}}}
+ save();render()}
+function applyStock(){const d=getDay(today());const vals={};let bad=null;
+ S.products.forEach(p=>{const el=document.getElementById('s_'+p.id);if(!el||el.value==='')return;const v=+el.value;if(!Number.isInteger(v)||v<0)bad=p.name;else vals[p.id]=v});
+ if(bad)return toast('Invalid number for '+bad);
+ if(mode==='open'){S.products.forEach(p=>{if(p.id in vals)d.open[p.id]=vals[p.id]});
+  if(S.products.some(p=>close(today(),p.id)<0))return toast('Opening is lower than sales already made');}
+ else{for(const id in vals){const p=S.products.find(x=>x.id===id);if(mode==='waste'&&vals[id]>close(today(),id))return toast('Wastage for '+p.name+' exceeds stock')}
+  for(const id in vals){const k=mode==='recv'?'recv':'waste';d[k][id]=q(d[k],id)+vals[id]}}
+ save();toast('Saved');checkAll();render()}
+function saveProduct(){const g=i=>$('#'+i).value.trim();const r={name:g('f_n'),cat:g('f_c'),size:g('f_z'),buy:g('f_b'),sell:g('f_s'),min:g('f_m')};
+ if(Object.values(r).some(v=>v===''))return toast('Fill in all fields');
+ ['buy','sell','min'].forEach(k=>r[k]=+r[k]);if([r.buy,r.sell,r.min].some(v=>!(v>=0)))return toast('Prices and minimum cannot be negative');
+ if(edit&&edit!=='new'){Object.assign(S.products.find(p=>p.id===edit),r)}else{r.id='p'+(S.n++);S.products.push(r)}
+ edit=null;save();toast('Product saved');render()}
+function delProduct(id){if(!confirm('Delete this product?'))return;S.products=S.products.filter(p=>p.id!==id);save();render()}
+function csv(d){const x=getDay(d);let o='Product,Opening,Received,Sold,Wasted,Closing,Sales,Profit\n';S.products.forEach(p=>{const n=q(x.sold,p.id);o+=[p.name,q(x.open,p.id),q(x.recv,p.id),n,q(x.waste,p.id),close(d,p.id),n*p.sell,n*(p.sell-p.buy)].join(',')+'\n'});return o}
+function showCsv(){const d=rd||today();$('#csvbox').innerHTML=`<textarea id="csvt" readonly>${esc(csv(d))}</textarea><p class="mu">Select all, copy, and paste into Excel or Google Sheets.</p>`;$('#csvt').select()}
+function prt(){try{window.print()}catch(e){toast('Printing is not available here')}}
+
+function render(){document.documentElement.dataset.theme=S.theme;const A=$('#app'),N=$('#nav');
+ if(!user){N.innerHTML='';A.innerHTML=`${logo(0)}<div class="card"><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="Enter PIN"><div class="row" style="margin-top:12px"><button onclick="login('manager')">Manager</button><button class="b2" onclick="login('bartender')">Bartender</button></div><p class="mu">Demo PINs: manager 1234, bartender 0000. Logins are only a convenience on this device, not real security.</p></div><button class="b2" onclick="theme()">Toggle dark / light</button>`;return}
+ const cb=['chat','💬','Chat'+(unread()?' ('+unread()+')':'')],tabs=user==='manager'?[['home','🏠','Home'],['sell','🛒','Sell'],['stock','📦','Stock'],['prod','🍾','Drinks'],['rep','📊','Reports'],cb]:[['sell','🛒','Sell'],cb];
+ N.innerHTML=tabs.map(t=>`<button class="${tab===t[0]?'on':''}" onclick="go('${t[0]}')">${t[1]}<br>${t[2]}</button>`).join('');
+ const d=getDay(today()),T=totals(today());
+ let h=logo(1)+`<div class="row np" style="margin-bottom:8px"><span class="mu">${user==='manager'?'Manager':'Bartender'} · ${today()} · ${DB&&LIVE?'🟢 shared':DB?'🟡 connecting':'⚪ this phone only'}</span><button class="b2" style="flex:0 0 auto;padding:8px 12px;min-height:40px" onclick="theme()">🌓</button><button class="b2" style="flex:0 0 auto;padding:8px 12px;min-height:40px" onclick="logout()">Log out</button></div>`;
+ if(tab==='home'){const low=S.products.filter(p=>close(today(),p.id)<=p.min);
+  const top=S.products.map(p=>({p,n:q(d.sold,p.id)})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n).slice(0,5);
+  h+=`<h2>Dashboard</h2>${alerts().map(a=>`<div class="card al ${a[0]}">${a[1]}</div>`).join('')}<div class="grid"><div class="card stat"><span class="mu">Today's sales</span><b>${f(T.s)}</b></div><div class="card stat"><span class="mu">Today's profit</span><b class="ok">${f(T.p)}</b></div></div>
+  <div class="card"><h3>⚠️ Low stock</h3>${low.length?low.map(p=>`<div class="item"><span>${esc(p.name)}</span><b class="low">${close(today(),p.id)} left (min ${p.min})</b></div>`).join(''):'<p class="mu">Nothing is low. 👍</p>'}</div>
+  <div class="card"><h3>🏆 Top sellers today</h3>${top.length?top.map(x=>`<div class="item"><span>${esc(x.p.name)}</span><b>${x.n} sold</b></div>`).join(''):'<p class="mu">No sales yet today.</p>'}</div>${trendCard()}${settingsCard()}`}
+ if(tab==='sell'){h+=`<h2>Record sale</h2>${voiceCard()}<div class="grid">${S.products.map(p=>{const s=close(today(),p.id);return`<button class="pb" onclick="sell('${p.id}')"><b>${esc(p.name)}</b><small>${esc(p.size)} · ${f(p.sell)}</small><small class="${s<=p.min?'low':''}">${s} in stock</small></button>`}).join('')}</div>`;
+  if(user==='manager'&&d.log.length)h+=`<div class="card" style="margin-top:12px"><h3>Recent sales</h3>${d.log.map((l,i)=>[l,i]).slice(-5).reverse().map(([l,i])=>`<div class="item"><span>${l.t} · ${l.q} × ${esc((S.products.find(p=>p.id===l.id)||{name:'?'}).name)}</span><button class="b2 bd" style="padding:6px 12px;min-height:36px;color:#fff" onclick="undo(${i})">Undo</button></div>`).join('')}</div>`}
+ if(tab==='chat'){h+=`<h2>Team chat</h2><div class="card"><div id="cl" style="max-height:48vh;overflow:auto">${chatHTML()}</div><div class="row" style="margin-top:10px"><input id="cm" placeholder="${DB?'Type a message':'Chat needs shared mode'}" onkeydown="if(event.key==='Enter')sendMsg()"><button style="flex:0 0 90px" onclick="sendMsg()">Send</button></div></div>`;seen=Date.now();try{localStorage.setItem('zeseen',seen)}catch(x){}}
+ if(tab==='stock'){const L={open:'Opening stock (set)',recv:'Stock received (add)',waste:'Wastage / breakage (add)'};
+  h+=`<h2>Stock</h2><div class="row" style="margin-bottom:10px">${Object.keys(L).map(k=>`<button class="${mode===k?'':'b2'}" style="padding:10px 4px;font-size:13px" onclick="mode='${k}';render()">${k==='open'?'Opening':k==='recv'?'Received':'Wastage'}</button>`).join('')}</div>
+  <div class="card"><h3>${L[mode]}</h3><p class="mu">${mode==='open'?'Pre-filled from yesterday’s closing. Change only if the physical count differs.':'Enter the quantity to add. Leave blank to skip.'}</p>
+  ${S.products.map(p=>`<div class="item"><span>${esc(p.name)}<br><small class="mu">Now: ${close(today(),p.id)}</small></span><input style="width:100px" id="s_${p.id}" type="number" inputmode="numeric" min="0" step="1" ${mode==='open'?`value="${q(d.open,p.id)}"`:'placeholder="0"'}></div>`).join('')}
+  <button style="width:100%;margin-top:12px" onclick="applyStock()">Save</button></div>`}
+ if(tab==='prod'){if(edit){const p=edit==='new'?{name:'',cat:'Beer',size:'',buy:'',sell:'',min:5}:S.products.find(x=>x.id===edit);
+   h+=`<h2>${edit==='new'?'Add drink':'Edit drink'}</h2><div class="card"><label>Name</label><input id="f_n" value="${esc(p.name)}"><label>Category</label><select id="f_c">${['Beer','Spirit','Wine','Soft drink','Other'].map(c=>`<option ${c===p.cat?'selected':''}>${c}</option>`).join('')}</select><label>Bottle size (e.g. 500ml)</label><input id="f_z" value="${esc(p.size)}"><label>Buying price</label><input id="f_b" type="number" inputmode="decimal" min="0" value="${p.buy}"><label>Selling price</label><input id="f_s" type="number" inputmode="decimal" min="0" value="${p.sell}"><label>Low-stock level</label><input id="f_m" type="number" inputmode="numeric" min="0" value="${p.min}"><div class="row" style="margin-top:12px"><button class="b2" onclick="edit=null;render()">Cancel</button><button onclick="saveProduct()">Save</button></div></div>`}
+  else h+=`<h2>Drinks</h2><button style="width:100%;margin-bottom:12px" onclick="edit='new';render()">+ Add drink</button><div class="card">${S.products.map(p=>`<div class="item"><span><b>${esc(p.name)}</b> <small class="mu">${esc(p.cat)} · ${esc(p.size)}<br>Buy ${f(p.buy)} · Sell ${f(p.sell)} · Min ${p.min}</small></span><span class="row" style="flex:0 0 auto"><button class="b2" style="padding:8px 12px" onclick="edit='${p.id}';render()">Edit</button><button class="bd" style="padding:8px 12px" onclick="delProduct('${p.id}')">✕</button></span></div>`).join('')||'<p class="mu">No drinks yet.</p>'}</div>`}
+ if(tab==='rep'){const D=rd||today(),x=getDay(D),w=lastN(7);
+  const tot=S.products.map(p=>({p,n:w.reduce((a,k)=>a+q((S.days[k]||{}).sold,p.id),0)})).sort((a,b)=>b.n-a.n);
+  const W=w.map(k=>totals(k)),ws=W.reduce((a,t)=>a+t.s,0),wp=W.reduce((a,t)=>a+t.p,0);
+  h+=`<h2>Reports</h2><div class="card"><label>Date</label><input type="date" value="${D}" max="${today()}" onchange="rd=this.value||null;render()"><h3 style="margin-top:12px">Daily stock report</h3><div class="sc"><table><tr><th>Drink</th><th>Open</th><th>Recv</th><th>Sold</th><th>Waste</th><th>Close</th></tr>${S.products.map(p=>`<tr><td>${esc(p.name)}</td><td>${q(x.open,p.id)}</td><td>${q(x.recv,p.id)}</td><td>${q(x.sold,p.id)}</td><td>${q(x.waste,p.id)}</td><td><b class="${close(D,p.id)<=p.min?'low':''}">${close(D,p.id)}</b></td></tr>`).join('')}</table></div><p>Sales <b>${f(totals(D).s)}</b> · Profit <b class="ok">${f(totals(D).p)}</b></p>
+  <div class="row np"><button onclick="showCsv()">Excel (CSV)</button><button class="b2" onclick="prt()">PDF / Print</button></div><div id="csvbox"></div></div>
+  <div class="card"><h3>Last 7 days</h3><div class="sc"><table><tr><th>Date</th><th>Sales</th><th>Profit</th></tr>${w.map((k,i)=>`<tr><td>${k.slice(5)}</td><td>${f(W[i].s)}</td><td>${f(W[i].p)}</td></tr>`).join('')}<tr><th>Total</th><th>${f(ws)}</th><th>${f(wp)}</th></tr></table></div></div>
+  <div class="card"><h3>🏆 Best sellers (7 days)</h3>${tot.slice(0,3).map(t=>`<div class="item"><span>${esc(t.p.name)}</span><b>${t.n}</b></div>`).join('')}<h3 style="margin-top:12px">🐢 Slow movers</h3>${tot.slice(-3).reverse().map(t=>`<div class="item"><span>${esc(t.p.name)}</span><b>${t.n}</b></div>`).join('')}</div>`}
+ A.innerHTML=h;const cl=$('#cl');if(cl)cl.scrollTop=cl.scrollHeight}
+load();render();initDB();
+</script></body></html>
